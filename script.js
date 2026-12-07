@@ -18,7 +18,8 @@ const paisagens = [
 const obra = [
   {src:'imagens/novembro-2026/acesso-paisagem.webp',label:'Terraplanagem do acesso interno · Novembro de 2026',alt:'Serviço de terraplanagem com montanhas ao fundo'},
   {src:'imagens/novembro-2026/acesso-execucao.webp',label:'Execução do acesso interno · Novembro de 2026',alt:'Retroescavadeira movimentando terra no acesso'},
-  {src:'imagens/novembro-2026/acesso-terreno.webp',label:'Área terraplanada do acesso interno · Novembro de 2026',alt:'Área de terra movimentada diante do vale'}
+  {src:'imagens/novembro-2026/acesso-terreno.webp',label:'Área terraplanada do acesso interno · Novembro de 2026',alt:'Área de terra movimentada diante do vale'},
+  {src:'imagens/casal-no-terreno.webp',label:'Juntos nos primeiros passos · Registro no terreno',alt:'Casal sorrindo diante de uma retroescavadeira no terreno dos Chalés Pavão'}
 ];
 const $ = s=>document.querySelector(s);
 const menu=$('.menu-toggle'),nav=$('.nav');
